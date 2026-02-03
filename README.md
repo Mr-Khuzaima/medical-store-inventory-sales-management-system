@@ -71,3 +71,13 @@ export default defineConfig([
   },
 ])
 ```
+
+``` Email: mkhuzimaiqbal@gmail.com```
+``` Password: 12345678   ```
+
+to do List
+1. Charts with fake or placeholder records.
+2. Implement or Understand API working
+3. Implement or understant JW Tokens working
+4. Understand the Server Workings
+5. Understand the Authentication Working

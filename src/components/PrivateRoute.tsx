@@ -1,6 +1,5 @@
 import React from 'react';
 import { Navigate } from 'react-router-dom';
-import { supabase } from '../supabaseClient';
 import type { Session } from '@supabase/supabase-js';
 
 interface PrivateRouteProps {
